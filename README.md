@@ -173,6 +173,7 @@ Legend: 📦 Open Source &nbsp;&middot;&nbsp; 🆓 Free / Has Free Tier &nbsp;&m
 
 ## Blockchain Intelligence
 
+- 📦🆓 [Chain.Love MCP](https://github.com/Chain-Love/chain.love-mcp) — Hosted remote MCP gateway (`https://app.chain.love/mcp`, Streamable HTTP) for discovering and comparing verified Web3 infrastructure (RPCs, block explorers, bridges, security tools, and analytics) across 50+ blockchains. Docs: https://chain-love.gitbook.io/mcp-module
 - 🆓💰 [Iris](https://iriscan.app/mcp) — Who is behind a wallet on Solana, EVM chains, Bitcoin or Tron: who funded it, where its money went, labels from 640,000+ known addresses with their source, and traces through mixers and bridges. 6 tools. API key; 10 free analyses, then 3 a day. MCP: https://iriscan.app/mcp
 - 📦🆓💰 [Bridge Watch](https://github.com/LakeSky/bridge-watch) — On-chain address intelligence on Base: resolve any EVM address against 104,209 labeled entities (exchanges, bridges, contracts) for attribution in transaction analysis, plus a paid-endpoint catalog and bridge-transfer alerts. Free anonymous tier, then per-call x402 USDC micropayments. MCP: https://agentsapi.top/mcp
 - 💰 [TWZRD Agent Intel](https://intel.twzrd.xyz) — Blockchain OSINT for AI agent trust scoring — reads public Solana on-chain data (wallet history, transaction patterns) to score agent trustworthiness. Free preflight + paid signed V5 trust receipts via x402 micropayments. MCP: https://intel.twzrd.xyz/mcp
